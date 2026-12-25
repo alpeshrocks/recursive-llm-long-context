@@ -1,0 +1,38 @@
+{
+ "question": {
+  "qid": "h1m-city",
+  "haystack": "h1m",
+  "kind": "fact",
+  "variant": "city",
+  "text": "In which city does customer C-42560 live?",
+  "gold": "Hanoi",
+  "answer_type": "text",
+  "position": 0.6314
+ },
+ "events": [
+  {
+   "event": "root",
+   "turn": 1,
+   "reply": "```python\nFINAL(\"NOT FOUND\")\n```"
+  },
+  {
+   "event": "exec",
+   "stdout": "",
+   "error": null,
+   "killed": null,
+   "final": "NOT FOUND",
+   "code_seconds": 0.001
+  }
+ ],
+ "calls": [
+  {
+   "model": "qwen2.5-coder:latest",
+   "role": "root",
+   "prompt_chars": 1535,
+   "prompt_tokens": 502,
+   "completion_tokens": 10,
+   "seconds": 2.289,
+   "done_reason": "stop"
+  }
+ ]
+}

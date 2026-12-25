@@ -1,0 +1,264 @@
+{
+ "haystacks": {
+  "h050k": {
+   "seed": 101,
+   "chars": 150006,
+   "lines": 1544,
+   "sha256": "8cb015ac4f89acc6b90c087debfc2b26b1c20c7a625364b52a4dab760ca5c46a"
+  },
+  "h250k": {
+   "seed": 202,
+   "chars": 750096,
+   "lines": 7706,
+   "sha256": "6c15c784f9bcfbfcee2780dd7445b360afe0bc40f6859c29b1cc474ec938aa51"
+  },
+  "h1m": {
+   "seed": 303,
+   "chars": 3000081,
+   "lines": 30806,
+   "sha256": "ebe6670dbb39d9feed41902264db0b6b01f35e134c2acb798bec7811a46dcc92"
+  }
+ },
+ "questions": [
+  {
+   "qid": "h050k-vault",
+   "haystack": "h050k",
+   "kind": "fact",
+   "variant": "vault",
+   "text": "What is the badge code for vault H-248?",
+   "gold": "1698",
+   "answer_type": "code",
+   "position": 0.7278
+  },
+  {
+   "qid": "h050k-error_count",
+   "haystack": "h050k",
+   "kind": "aggregate",
+   "variant": "error_count",
+   "text": "How many log lines have svc=inventory and level=ERROR?",
+   "gold": "10",
+   "answer_type": "int",
+   "position": null
+  },
+  {
+   "qid": "h050k-order_city",
+   "haystack": "h050k",
+   "kind": "multihop",
+   "variant": "order_city",
+   "text": "In which city does the customer who placed order O-952141 live?",
+   "gold": "Porto",
+   "answer_type": "text",
+   "position": 0.4789
+  },
+  {
+   "qid": "h050k-vault_absent",
+   "haystack": "h050k",
+   "kind": "absent",
+   "variant": "vault_absent",
+   "text": "What is the badge code for vault X-722?",
+   "gold": "NOT FOUND",
+   "answer_type": "absent",
+   "position": null
+  },
+  {
+   "qid": "h250k-vault",
+   "haystack": "h250k",
+   "kind": "fact",
+   "variant": "vault",
+   "text": "What is the badge code for vault B-850?",
+   "gold": "2260",
+   "answer_type": "code",
+   "position": 0.7949
+  },
+  {
+   "qid": "h250k-error_count",
+   "haystack": "h250k",
+   "kind": "aggregate",
+   "variant": "error_count",
+   "text": "How many log lines have svc=search and level=ERROR?",
+   "gold": "75",
+   "answer_type": "int",
+   "position": null
+  },
+  {
+   "qid": "h250k-order_city",
+   "haystack": "h250k",
+   "kind": "multihop",
+   "variant": "order_city",
+   "text": "In which city does the customer who placed order O-360236 live?",
+   "gold": "Perth",
+   "answer_type": "text",
+   "position": 0.3707
+  },
+  {
+   "qid": "h250k-vault_absent",
+   "haystack": "h250k",
+   "kind": "absent",
+   "variant": "vault_absent",
+   "text": "What is the badge code for vault V-947?",
+   "gold": "NOT FOUND",
+   "answer_type": "absent",
+   "position": null
+  },
+  {
+   "qid": "h1m-vault",
+   "haystack": "h1m",
+   "kind": "fact",
+   "variant": "vault",
+   "text": "What is the badge code for vault F-290?",
+   "gold": "6146",
+   "answer_type": "code",
+   "position": 0.1194
+  },
+  {
+   "qid": "h1m-error_count",
+   "haystack": "h1m",
+   "kind": "aggregate",
+   "variant": "error_count",
+   "text": "How many log lines have svc=payments and level=ERROR?",
+   "gold": "284",
+   "answer_type": "int",
+   "position": null
+  },
+  {
+   "qid": "h1m-order_city",
+   "haystack": "h1m",
+   "kind": "multihop",
+   "variant": "order_city",
+   "text": "In which city does the customer who placed order O-649938 live?",
+   "gold": "Calgary",
+   "answer_type": "text",
+   "position": 0.7792
+  },
+  {
+   "qid": "h1m-vault_absent",
+   "haystack": "h1m",
+   "kind": "absent",
+   "variant": "vault_absent",
+   "text": "What is the badge code for vault H-912?",
+   "gold": "NOT FOUND",
+   "answer_type": "absent",
+   "position": null
+  },
+  {
+   "qid": "h050k-city",
+   "haystack": "h050k",
+   "kind": "fact",
+   "variant": "city",
+   "text": "In which city does customer C-75005 live?",
+   "gold": "Tallinn",
+   "answer_type": "text",
+   "position": 0.9994
+  },
+  {
+   "qid": "h050k-refund_total",
+   "haystack": "h050k",
+   "kind": "aggregate",
+   "variant": "refund_total",
+   "text": "What is the total amount of all orders with status=REFUNDED and warehouse=WH-04?",
+   "gold": "1413.58",
+   "answer_type": "money",
+   "position": null
+  },
+  {
+   "qid": "h050k-name_status",
+   "haystack": "h050k",
+   "kind": "multihop",
+   "variant": "name_status",
+   "text": "The customer named Lio Dorsilmir placed exactly one order. What is the status of that order?",
+   "gold": "PENDING",
+   "answer_type": "text",
+   "position": 0.9449
+  },
+  {
+   "qid": "h050k-city_absent",
+   "haystack": "h050k",
+   "kind": "absent",
+   "variant": "city_absent",
+   "text": "In which city does customer C-33918 live?",
+   "gold": "NOT FOUND",
+   "answer_type": "absent",
+   "position": null
+  },
+  {
+   "qid": "h250k-city",
+   "haystack": "h250k",
+   "kind": "fact",
+   "variant": "city",
+   "text": "In which city does customer C-17798 live?",
+   "gold": "Osaka",
+   "answer_type": "text",
+   "position": 0.4258
+  },
+  {
+   "qid": "h250k-refund_total",
+   "haystack": "h250k",
+   "kind": "aggregate",
+   "variant": "refund_total",
+   "text": "What is the total amount of all orders with status=REFUNDED and warehouse=WH-10?",
+   "gold": "7482.60",
+   "answer_type": "money",
+   "position": null
+  },
+  {
+   "qid": "h250k-name_status",
+   "haystack": "h250k",
+   "kind": "multihop",
+   "variant": "name_status",
+   "text": "The customer named Pell Mirven placed exactly one order. What is the status of that order?",
+   "gold": "REFUNDED",
+   "answer_type": "text",
+   "position": 0.3085
+  },
+  {
+   "qid": "h250k-city_absent",
+   "haystack": "h250k",
+   "kind": "absent",
+   "variant": "city_absent",
+   "text": "In which city does customer C-44274 live?",
+   "gold": "NOT FOUND",
+   "answer_type": "absent",
+   "position": null
+  },
+  {
+   "qid": "h1m-city",
+   "haystack": "h1m",
+   "kind": "fact",
+   "variant": "city",
+   "text": "In which city does customer C-42560 live?",
+   "gold": "Hanoi",
+   "answer_type": "text",
+   "position": 0.6314
+  },
+  {
+   "qid": "h1m-refund_total",
+   "haystack": "h1m",
+   "kind": "aggregate",
+   "variant": "refund_total",
+   "text": "What is the total amount of all orders with status=REFUNDED and warehouse=WH-09?",
+   "gold": "19861.93",
+   "answer_type": "money",
+   "position": null
+  },
+  {
+   "qid": "h1m-name_status",
+   "haystack": "h1m",
+   "kind": "multihop",
+   "variant": "name_status",
+   "text": "The customer named Ruby Broulel placed exactly one order. What is the status of that order?",
+   "gold": "SHIPPED",
+   "answer_type": "text",
+   "position": 0.6464
+  },
+  {
+   "qid": "h1m-city_absent",
+   "haystack": "h1m",
+   "kind": "absent",
+   "variant": "city_absent",
+   "text": "In which city does customer C-97628 live?",
+   "gold": "NOT FOUND",
+   "answer_type": "absent",
+   "position": null
+  }
+ ]
+}

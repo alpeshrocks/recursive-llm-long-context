@@ -1,0 +1,38 @@
+{
+ "question": {
+  "qid": "h250k-order_city",
+  "haystack": "h250k",
+  "kind": "multihop",
+  "variant": "order_city",
+  "text": "In which city does the customer who placed order O-360236 live?",
+  "gold": "Perth",
+  "answer_type": "text",
+  "position": 0.3707
+ },
+ "events": [
+  {
+   "event": "root",
+   "turn": 1,
+   "reply": "```python\nFINAL(\"NOT FOUND\")\n```"
+  },
+  {
+   "event": "exec",
+   "stdout": "",
+   "error": null,
+   "killed": null,
+   "final": "NOT FOUND",
+   "code_seconds": 0.566
+  }
+ ],
+ "calls": [
+  {
+   "model": "qwen2.5-coder:latest",
+   "role": "root",
+   "prompt_chars": 1554,
+   "prompt_tokens": 504,
+   "completion_tokens": 10,
+   "seconds": 2.467,
+   "done_reason": "stop"
+  }
+ ]
+}

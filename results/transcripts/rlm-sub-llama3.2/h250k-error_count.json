@@ -1,0 +1,38 @@
+{
+ "question": {
+  "qid": "h250k-error_count",
+  "haystack": "h250k",
+  "kind": "aggregate",
+  "variant": "error_count",
+  "text": "How many log lines have svc=search and level=ERROR?",
+  "gold": "75",
+  "answer_type": "int",
+  "position": null
+ },
+ "events": [
+  {
+   "event": "root",
+   "turn": 1,
+   "reply": "```python\ncount = 0\nfor line in context.splitlines():\n    if \"svc=search\" in line and \"level=ERROR\" in line:\n        count += 1\nFINAL(count)\n```"
+  },
+  {
+   "event": "exec",
+   "stdout": "",
+   "error": null,
+   "killed": null,
+   "final": "75",
+   "code_seconds": 0.006
+  }
+ ],
+ "calls": [
+  {
+   "model": "qwen2.5-coder:latest",
+   "role": "root",
+   "prompt_chars": 1542,
+   "prompt_tokens": 497,
+   "completion_tokens": 43,
+   "seconds": 53.795,
+   "done_reason": "stop"
+  }
+ ]
+}

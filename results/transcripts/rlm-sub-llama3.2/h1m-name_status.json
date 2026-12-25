@@ -1,0 +1,52 @@
+{
+ "question": {
+  "qid": "h1m-name_status",
+  "haystack": "h1m",
+  "kind": "multihop",
+  "variant": "name_status",
+  "text": "The customer named Ruby Broulel placed exactly one order. What is the status of that order?",
+  "gold": "SHIPPED",
+  "answer_type": "text",
+  "position": 0.6464
+ },
+ "events": [
+  {
+   "event": "root",
+   "turn": 1,
+   "reply": "```python\norder_id = \"O-896907\"\nstatus = llm_query(f\"Context: {context[:4000]} Order ID: {order_id} status\")\nFINAL(status)\n```"
+  },
+  {
+   "event": "subcall",
+   "prompt_head": "Context: 2026-03-01T00:00:02Z host=web-04 svc=auth level=INFO msg=\"token refreshed\" req=efa14204\nRECORD order id=O-896907 customer=C-29241 amount=385.03 status=CANCELLED warehouse=WH-08\n2026-03-01T00:00:04Z host=web-12 svc=cart level=INFO msg=\"token refreshed\" req=61296e4c\nRECORD order id=O-632371 c",
+   "reply": "The error message \"invalid session cookie\" is repeated multiple times, specifically:\n\n* 2026-03-01T00:01:27Z host=web-09 svc=email level=INFO msg=\"invalid session cookie\" req=769a2079\n* 2026-03-01T00:01:33Z host=web-20 svc=auth level=INFO msg=\"invalid session cookie\" req=5d061fc0"
+  },
+  {
+   "event": "exec",
+   "stdout": "",
+   "error": null,
+   "killed": null,
+   "final": "The error message \"invalid session cookie\" is repeated multiple times, specifically:\n\n* 2026-03-01T00:01:27Z host=web-09 svc=email level=INFO msg=\"invalid session cookie\" req=769a2079\n* 2026-03-01T00:01:33Z host=web-20 svc=auth level=INFO msg=\"invalid session cookie\" req=5d061fc0",
+   "code_seconds": 0.01
+  }
+ ],
+ "calls": [
+  {
+   "model": "qwen2.5-coder:latest",
+   "role": "root",
+   "prompt_chars": 1585,
+   "prompt_tokens": 509,
+   "completion_tokens": 47,
+   "seconds": 12.97,
+   "done_reason": "stop"
+  },
+  {
+   "model": "llama3.2:latest",
+   "role": "sub",
+   "prompt_chars": 4078,
+   "prompt_tokens": 1514,
+   "completion_tokens": 93,
+   "seconds": 18.282,
+   "done_reason": "stop"
+  }
+ ]
+}

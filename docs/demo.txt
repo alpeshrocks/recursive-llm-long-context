@@ -1,0 +1,36 @@
+$ make demo
+Input: 60,051 characters, 614 lines (seed 7).
+Model: scripted stand-in (reads perfectly what it is shown). Not a language model.
+
+question        gold        reference   truncation  bm25        mapreduce   rlm         
+vault           4628        4628 ok     NOT FOUN x  4628 ok     4628 ok     4628 ok     
+city            Accra       Accra ok    Accra ok    Accra ok    Accra ok    Accra ok    
+error_count     3           3 ok        0 x         3 ok        3 ok        3 ok        
+refund_total    500.24      500.24 ok   0.00 x      500.24 ok   500.24 ok   500.24 ok   
+order_city      Quito       Quito ok    NOT FOUN x  NOT FOUN x  Quito ok    Quito ok    
+name_status     PENDING     PENDING ok  NOT FOUN x  NOT FOUN x  NOT FOUN x  PENDING ok  
+vault_absent    NOT FOUND   NOT FOUN ok NOT FOUN ok NOT FOUN ok NOT FOUN ok NOT FOUN ok 
+city_absent     NOT FOUND   NOT FOUN ok NOT FOUN ok NOT FOUN ok NOT FOUN ok NOT FOUN ok 
+
+correct                     8/8         3/8         6/8         7/8         8/8         
+model calls                 0           8           8           64          17          
+
+RLM transcript for: What is the badge code for vault H-576?
+sandbox layer: sandbox-exec
+[root turn 1]
+I will search the context with code.
+```python
+i = context.find("vault H-576 is")
+if i < 0:
+    ans = "NOT FOUND"
+else:
+    ans = llm_query("What is the badge code? " + context[max(0, i - 200):i + 200])
+print(ans)
+```
+[sub-call] -> '4628'
+[repl] stdout='4628' final=None
+[root turn 2]
+```python
+FINAL(ans)
+```
+[repl] stdout='' final='4628'

@@ -1,0 +1,38 @@
+{
+ "question": {
+  "qid": "h050k-name_status",
+  "haystack": "h050k",
+  "kind": "multihop",
+  "variant": "name_status",
+  "text": "The customer named Lio Dorsilmir placed exactly one order. What is the status of that order?",
+  "gold": "PENDING",
+  "answer_type": "text",
+  "position": 0.9449
+ },
+ "events": [
+  {
+   "event": "root",
+   "turn": 1,
+   "reply": "```python\norder_id = \"O-754257\"\nstatus_pattern = re.compile(rf'record order id={order_id}.*?status=(.*?)\\s', re.IGNORECASE)\nmatch = status_pattern.search(context)\nif match:\n    status = match.group(1).strip()\n    FINAL(status)\nelse:\n    FINAL(\"NOT FOUND\")\n```"
+  },
+  {
+   "event": "exec",
+   "stdout": "",
+   "error": null,
+   "killed": null,
+   "final": "SHIPPED",
+   "code_seconds": 0.004
+  }
+ ],
+ "calls": [
+  {
+   "model": "qwen2.5-coder:latest",
+   "role": "root",
+   "prompt_chars": 1583,
+   "prompt_tokens": 506,
+   "completion_tokens": 77,
+   "seconds": 7.71,
+   "done_reason": "stop"
+  }
+ ]
+}

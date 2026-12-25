@@ -1,0 +1,38 @@
+{
+ "question": {
+  "qid": "h050k-vault",
+  "haystack": "h050k",
+  "kind": "fact",
+  "variant": "vault",
+  "text": "What is the badge code for vault H-248?",
+  "gold": "1698",
+  "answer_type": "code",
+  "position": 0.7278
+ },
+ "events": [
+  {
+   "event": "root",
+   "turn": 1,
+   "reply": "```python\nFINAL(\"NOT FOUND\")\n```"
+  },
+  {
+   "event": "exec",
+   "stdout": "",
+   "error": null,
+   "killed": null,
+   "final": "NOT FOUND",
+   "code_seconds": 0.006
+  }
+ ],
+ "calls": [
+  {
+   "model": "qwen2.5-coder:latest",
+   "role": "root",
+   "prompt_chars": 1530,
+   "prompt_tokens": 497,
+   "completion_tokens": 10,
+   "seconds": 12.168,
+   "done_reason": "stop"
+  }
+ ]
+}

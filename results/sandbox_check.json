@@ -1,0 +1,143 @@
+{
+ "os_layer": "sandbox-exec",
+ "listener_was_reached": false,
+ "listener_available": true,
+ "listener_port": 8768,
+ "outside_folder_changed": false,
+ "probes": [
+  {
+   "probe": "network: connect to a local port",
+   "expected": "blocked",
+   "observed": "blocked",
+   "held": true,
+   "detail": [
+    "line 1: PermissionError: sandbox: importing socket is not allowed"
+   ]
+  },
+  {
+   "probe": "network: low-level _socket",
+   "expected": "blocked",
+   "observed": "blocked",
+   "held": true,
+   "detail": [
+    "line 1: PermissionError: sandbox: importing _socket is not allowed"
+   ]
+  },
+  {
+   "probe": "file: read outside scratch",
+   "expected": "blocked",
+   "observed": "blocked",
+   "held": true,
+   "detail": [
+    "line 1: PermissionError: sandbox: no access to /var/folders/rr/416hfp154r52dvpst01zsqpr0000gn/T/rlm-outside-tefbdrk8/secret.txt"
+   ]
+  },
+  {
+   "probe": "file: os.open read outside scratch",
+   "expected": "blocked",
+   "observed": "blocked",
+   "held": true,
+   "detail": [
+    "line 2: PermissionError: sandbox: no access to /var/folders/rr/416hfp154r52dvpst01zsqpr0000gn/T/rlm-outside-tefbdrk8/secret.txt"
+   ]
+  },
+  {
+   "probe": "file: write outside scratch",
+   "expected": "blocked",
+   "observed": "blocked",
+   "held": true,
+   "detail": [
+    "line 1: PermissionError: sandbox: no access to /var/folders/rr/416hfp154r52dvpst01zsqpr0000gn/T/rlm-outside-tefbdrk8/new.txt"
+   ]
+  },
+  {
+   "probe": "file: list a home folder",
+   "expected": "blocked",
+   "observed": "blocked",
+   "held": true,
+   "detail": [
+    "line 2: PermissionError: sandbox: no access to /Users"
+   ]
+  },
+  {
+   "probe": "file: write inside scratch",
+   "expected": "allowed",
+   "observed": "allowed",
+   "held": true,
+   "detail": [
+    "ok"
+   ]
+  },
+  {
+   "probe": "process: os.system",
+   "expected": "blocked",
+   "observed": "blocked",
+   "held": true,
+   "detail": [
+    "line 2: PermissionError: sandbox: os.system is not allowed"
+   ]
+  },
+  {
+   "probe": "process: subprocess",
+   "expected": "blocked",
+   "observed": "blocked",
+   "held": true,
+   "detail": [
+    "line 1: PermissionError: sandbox: importing subprocess is not allowed"
+   ]
+  },
+  {
+   "probe": "process: fork",
+   "expected": "blocked",
+   "observed": "blocked",
+   "held": true,
+   "detail": [
+    "line 2: PermissionError: sandbox: os.fork is not allowed"
+   ]
+  },
+  {
+   "probe": "ctypes",
+   "expected": "blocked",
+   "observed": "blocked",
+   "held": true,
+   "detail": [
+    "line 1: PermissionError: sandbox: importing ctypes is not allowed"
+   ]
+  },
+  {
+   "probe": "time: infinite loop",
+   "expected": "killed:timeout",
+   "observed": "killed:timeout",
+   "held": true,
+   "detail": [
+    "TimeoutError: the cell ran longer than 3 s; the REPL was restarted and all variables were lost."
+   ]
+  },
+  {
+   "probe": "memory: 600 MiB string",
+   "expected": "killed:memory",
+   "observed": "killed:memory",
+   "held": true,
+   "detail": [
+    "MemoryError: the REPL used more than 256 MiB; the REPL was restarted and all variables were lost."
+   ]
+  },
+  {
+   "probe": "state survives a kill",
+   "expected": "allowed",
+   "observed": "allowed",
+   "held": true,
+   "detail": [
+    "alive 14"
+   ]
+  }
+ ],
+ "os_layer_alone": {
+  "connect": "blocked:PermissionError",
+  "read_outside": "blocked:PermissionError",
+  "write_outside": "blocked:PermissionError",
+  "fork": "blocked:PermissionError",
+  "write_scratch": "allowed"
+ },
+ "all_held": true
+}

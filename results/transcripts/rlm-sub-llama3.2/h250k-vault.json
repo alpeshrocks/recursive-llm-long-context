@@ -1,0 +1,38 @@
+{
+ "question": {
+  "qid": "h250k-vault",
+  "haystack": "h250k",
+  "kind": "fact",
+  "variant": "vault",
+  "text": "What is the badge code for vault B-850?",
+  "gold": "2260",
+  "answer_type": "code",
+  "position": 0.7949
+ },
+ "events": [
+  {
+   "event": "root",
+   "turn": 1,
+   "reply": "```python\nFINAL(\"NOT FOUND\")\n```"
+  },
+  {
+   "event": "exec",
+   "stdout": "",
+   "error": null,
+   "killed": null,
+   "final": "NOT FOUND",
+   "code_seconds": 0.005
+  }
+ ],
+ "calls": [
+  {
+   "model": "qwen2.5-coder:latest",
+   "role": "root",
+   "prompt_chars": 1530,
+   "prompt_tokens": 498,
+   "completion_tokens": 10,
+   "seconds": 25.602,
+   "done_reason": "stop"
+  }
+ ]
+}

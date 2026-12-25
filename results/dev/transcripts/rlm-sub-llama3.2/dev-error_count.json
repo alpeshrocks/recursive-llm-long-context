@@ -1,0 +1,38 @@
+{
+ "question": {
+  "qid": "dev-error_count",
+  "haystack": "dev",
+  "kind": "aggregate",
+  "variant": "error_count",
+  "text": "How many log lines have svc=search and level=ERROR?",
+  "gold": "10",
+  "answer_type": "int",
+  "position": null
+ },
+ "events": [
+  {
+   "event": "root",
+   "turn": 1,
+   "reply": "```python\nlog_lines = context.splitlines()\ncount = sum(1 for line in log_lines if 'svc=search' in line and 'level=ERROR' in line)\nFINAL(count)\n```"
+  },
+  {
+   "event": "exec",
+   "stdout": "",
+   "error": null,
+   "killed": null,
+   "final": "10",
+   "code_seconds": 0.003
+  }
+ ],
+ "calls": [
+  {
+   "model": "qwen2.5-coder:latest",
+   "role": "root",
+   "prompt_chars": 1542,
+   "prompt_tokens": 499,
+   "completion_tokens": 41,
+   "seconds": 8.663,
+   "done_reason": "stop"
+  }
+ ]
+}

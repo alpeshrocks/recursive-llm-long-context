@@ -1,0 +1,38 @@
+{
+ "question": {
+  "qid": "dev-vault_absent",
+  "haystack": "dev",
+  "kind": "absent",
+  "variant": "vault_absent",
+  "text": "What is the badge code for vault D-797?",
+  "gold": "NOT FOUND",
+  "answer_type": "absent",
+  "position": null
+ },
+ "events": [
+  {
+   "event": "root",
+   "turn": 1,
+   "reply": "```python\nFINAL(\"NOT FOUND\")\n```"
+  },
+  {
+   "event": "exec",
+   "stdout": "",
+   "error": null,
+   "killed": null,
+   "final": "NOT FOUND",
+   "code_seconds": 0.002
+  }
+ ],
+ "calls": [
+  {
+   "model": "qwen2.5-coder:latest",
+   "role": "root",
+   "prompt_chars": 1530,
+   "prompt_tokens": 500,
+   "completion_tokens": 10,
+   "seconds": 4.136,
+   "done_reason": "stop"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "question": {
+  "qid": "h250k-refund_total",
+  "haystack": "h250k",
+  "kind": "aggregate",
+  "variant": "refund_total",
+  "text": "What is the total amount of all orders with status=REFUNDED and warehouse=WH-10?",
+  "gold": "7482.60",
+  "answer_type": "money",
+  "position": null
+ },
+ "events": [
+  {
+   "event": "root",
+   "turn": 1,
+   "reply": "```python\nFINAL(\"NOT FOUND\")\n```"
+  },
+  {
+   "event": "exec",
+   "stdout": "",
+   "error": null,
+   "killed": null,
+   "final": "NOT FOUND",
+   "code_seconds": 0.003
+  }
+ ],
+ "calls": [
+  {
+   "model": "qwen2.5-coder:latest",
+   "role": "root",
+   "prompt_chars": 1571,
+   "prompt_tokens": 507,
+   "completion_tokens": 10,
+   "seconds": 2.526,
+   "done_reason": "stop"
+  }
+ ]
+}

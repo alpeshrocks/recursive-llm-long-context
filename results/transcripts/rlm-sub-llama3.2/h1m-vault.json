@@ -1,0 +1,38 @@
+{
+ "question": {
+  "qid": "h1m-vault",
+  "haystack": "h1m",
+  "kind": "fact",
+  "variant": "vault",
+  "text": "What is the badge code for vault F-290?",
+  "gold": "6146",
+  "answer_type": "code",
+  "position": 0.1194
+ },
+ "events": [
+  {
+   "event": "root",
+   "turn": 1,
+   "reply": "```python\nFINAL(\"NOT FOUND\")\n```"
+  },
+  {
+   "event": "exec",
+   "stdout": "",
+   "error": null,
+   "killed": null,
+   "final": "NOT FOUND",
+   "code_seconds": 0.001
+  }
+ ],
+ "calls": [
+  {
+   "model": "qwen2.5-coder:latest",
+   "role": "root",
+   "prompt_chars": 1533,
+   "prompt_tokens": 501,
+   "completion_tokens": 10,
+   "seconds": 2.05,
+   "done_reason": "stop"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "question": {
+  "qid": "h250k-city_absent",
+  "haystack": "h250k",
+  "kind": "absent",
+  "variant": "city_absent",
+  "text": "In which city does customer C-44274 live?",
+  "gold": "NOT FOUND",
+  "answer_type": "absent",
+  "position": null
+ },
+ "events": [
+  {
+   "event": "root",
+   "turn": 1,
+   "reply": "```python\nFINAL(\"NOT FOUND\")\n```"
+  },
+  {
+   "event": "exec",
+   "stdout": "",
+   "error": null,
+   "killed": null,
+   "final": "NOT FOUND",
+   "code_seconds": 0.002
+  }
+ ],
+ "calls": [
+  {
+   "model": "qwen2.5-coder:latest",
+   "role": "root",
+   "prompt_chars": 1532,
+   "prompt_tokens": 499,
+   "completion_tokens": 10,
+   "seconds": 2.293,
+   "done_reason": "stop"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "planning_chars_per_token": 2.5,
+ "load_avg_1m_start": 5.45,
+ "machine_shared": true,
+ "models": {
+  "qwen2.5-coder:latest": {
+   "kinds": {
+    "log": {
+     "chars": 2313,
+     "prompt_tokens": 1176,
+     "chars_per_token": 1.967,
+     "prompt_tokens_per_second": 84.7
+    },
+    "record": {
+     "chars": 2378,
+     "prompt_tokens": 1054,
+     "chars_per_token": 2.256,
+     "prompt_tokens_per_second": 90.9
+    },
+    "memo": {
+     "chars": 2385,
+     "prompt_tokens": 657,
+     "chars_per_token": 3.63,
+     "prompt_tokens_per_second": 96.1
+    }
+   },
+   "min_chars_per_token": 1.967,
+   "fits_planning_constant": false
+  },
+  "llama3.2:latest": {
+   "kinds": {
+    "log": {
+     "chars": 2313,
+     "prompt_tokens": 924,
+     "chars_per_token": 2.503,
+     "prompt_tokens_per_second": 132.2
+    },
+    "record": {
+     "chars": 2378,
+     "prompt_tokens": 833,
+     "chars_per_token": 2.855,
+     "prompt_tokens_per_second": 222.3
+    },
+    "memo": {
+     "chars": 2385,
+     "prompt_tokens": 587,
+     "chars_per_token": 4.063,
+     "prompt_tokens_per_second": 198.3
+    }
+   },
+   "min_chars_per_token": 2.503,
+   "fits_planning_constant": true
+  }
+ },
+ "load_avg_1m_end": 4.13
+}
