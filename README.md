@@ -1,4 +1,4 @@
-# rlm-on-a-laptop
+# recursive-llm-long-context
 
 Tests whether a 7B model on a laptop answers questions over inputs far longer than its
 4,096-token window better by working on them through a sandboxed Python REPL (a Recursive
